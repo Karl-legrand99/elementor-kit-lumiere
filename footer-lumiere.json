@@ -1,0 +1,204 @@
+{
+  "version": "0.3",
+  "title": "Institut Lumiere - Footer",
+  "type": "footer",
+  "content": [
+    {
+      "id": "footer-section",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "background_background": "classic",
+        "background_color": "#3D3229",
+        "padding": {"unit": "px", "top": 80, "bottom": 40}
+      },
+      "elements": [
+        {
+          "id": "footer-container",
+          "elType": "container",
+          "settings": {
+            "width": {"unit": "px", "size": 1200}
+          },
+          "elements": [
+            {
+              "id": "footer-top",
+              "elType": "container",
+              "settings": {
+                "container_type": "grid",
+                "grid_columns_grid": {"unit": "fr", "size": 4},
+                "grid_columns_grid_tablet": {"unit": "fr", "size": 2},
+                "grid_columns_grid_mobile": {"unit": "fr", "size": 1},
+                "grid_gap": {"unit": "px", "column": 40, "row": 40},
+                "_margin": {"unit": "px", "bottom": 60}
+              },
+              "elements": [
+                {
+                  "id": "footer-col-1",
+                  "elType": "container",
+                  "settings": {},
+                  "elements": [
+                    {
+                      "id": "footer-logo",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Institut Lumière",
+                        "header_size": "h3",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {"unit": "px", "size": 24},
+                        "title_color": "#FFFFFF",
+                        "_margin": {"unit": "px", "bottom": 16}
+                      }
+                    },
+                    {
+                      "id": "footer-desc",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "Soins du visage haute couture et expertise en esthétique depuis 2009.",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit": "px", "size": 14},
+                        "text_color": "rgba(255,255,255,0.7)"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "footer-col-2",
+                  "elType": "container",
+                  "settings": {},
+                  "elements": [
+                    {
+                      "id": "footer-title-2",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Navigation",
+                        "header_size": "h4",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit": "px", "size": 16},
+                        "typography_font_weight": "600",
+                        "title_color": "#FFFFFF",
+                        "_margin": {"unit": "px", "bottom": 20}
+                      }
+                    },
+                    {
+                      "id": "footer-links-2",
+                      "elType": "widget",
+                      "widgetType": "icon-list",
+                      "settings": {
+                        "icon_list": [
+                          {"text": "Accueil", "link": {"url": "#"}},
+                          {"text": "Nos soins", "link": {"url": "#services"}},
+                          {"text": "À propos", "link": {"url": "#"}},
+                          {"text": "Contact", "link": {"url": "#contact"}}
+                        ],
+                        "space_between": {"unit": "px", "size": 12},
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit": "px", "size": 14},
+                        "text_color": "rgba(255,255,255,0.7)",
+                        "text_hover_color": "#C9A87C"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "footer-col-3",
+                  "elType": "container",
+                  "settings": {},
+                  "elements": [
+                    {
+                      "id": "footer-title-3",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Contact",
+                        "header_size": "h4",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit": "px", "size": 16},
+                        "typography_font_weight": "600",
+                        "title_color": "#FFFFFF",
+                        "_margin": {"unit": "px", "bottom": 20}
+                      }
+                    },
+                    {
+                      "id": "footer-contact",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"color: rgba(255,255,255,0.7); line-height: 1.8;\">12 rue de la Paix<br>75002 Paris<br>Tél : 01 23 45 67 89<br>contact@institut-lumiere.fr</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit": "px", "size": 14}
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "footer-col-4",
+                  "elType": "container",
+                  "settings": {},
+                  "elements": [
+                    {
+                      "id": "footer-title-4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Horaires",
+                        "header_size": "h4",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit": "px", "size": 16},
+                        "typography_font_weight": "600",
+                        "title_color": "#FFFFFF",
+                        "_margin": {"unit": "px", "bottom": 20}
+                      }
+                    },
+                    {
+                      "id": "footer-hours",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"color: rgba(255,255,255,0.7); line-height: 1.8;\">Lun - Ven : 9h30 - 19h<br>Samedi : 10h - 18h<br>Dimanche : Fermé</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit": "px", "size": 14}
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "footer-bottom",
+              "elType": "container",
+              "settings": {
+                "border_border": "solid",
+                "border_width": {"unit": "px", "top": 1, "right": 0, "bottom": 0, "left": 0},
+                "border_color": "rgba(255,255,255,0.1)",
+                "padding": {"unit": "px", "top": 30},
+                "text_align": "center"
+              },
+              "elements": [
+                {
+                  "id": "footer-copyright",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p style=\"color: rgba(255,255,255,0.5); font-size: 13px;\">© 2024 Institut Lumière. Tous droits réservés.</p>",
+                    "align": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

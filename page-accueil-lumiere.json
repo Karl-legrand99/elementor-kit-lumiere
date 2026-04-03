@@ -1,0 +1,524 @@
+{
+  "version": "0.3",
+  "title": "Institut Lumiere - Accueil",
+  "type": "page",
+  "content": [
+    {
+      "id": "hero-section",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "min_height": {"unit": "vh", "size": 100},
+        "background_background": "classic",
+        "background_color": "#FDFBF7"
+      },
+      "elements": [
+        {
+          "id": "hero-container",
+          "elType": "container",
+          "settings": {
+            "width": {"unit": "px", "size": 1200},
+            "padding": {"unit": "px", "top": 100, "bottom": 100}
+          },
+          "elements": [
+            {
+              "id": "hero-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Sublimez votre beauté naturelle",
+                "header_size": "h1",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {"unit": "px", "size": 56},
+                "typography_line_height": {"unit": "em", "size": 1.2},
+                "title_color": "#3D3229"
+              }
+            },
+            {
+              "id": "hero-subtitle",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align: center;\">Soins du visage haute couture dans un cadre intimiste et raffiné. Laissez-vous chouchouter par nos expertes en esthétique.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {"unit": "px", "size": 18},
+                "typography_line_height": {"unit": "em", "size": 1.6},
+                "text_color": "#6B5D4F",
+                "align": "center",
+                "_element_width": "initial",
+                "_element_custom_width": {"unit": "px", "size": 600}
+              }
+            },
+            {
+              "id": "hero-buttons",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Réserver un soin",
+                "align": "center",
+                "size": "lg",
+                "background_color": "#C9A87C",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {"unit": "px", "top": 50, "right": 50, "bottom": 50, "left": 50},
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_weight": "600",
+                "hover_background_color": "#B8996D",
+                "hover_color": "#FFFFFF",
+                "icon_align": "right",
+                "icon_indent": {"unit": "px", "size": 8}
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stats-section",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "stats-container",
+          "elType": "container",
+          "settings": {
+            "width": {"unit": "px", "size": 1200},
+            "padding": {"unit": "px", "top": 60, "bottom": 60}
+          },
+          "elements": [
+            {
+              "id": "stats-row",
+              "elType": "container",
+              "settings": {
+                "container_type": "flex",
+                "flex_direction": "row",
+                "flex_justify_content": "center",
+                "flex_gap": {"unit": "px", "column": 100}
+              },
+              "elements": [
+                {
+                  "id": "stat-1",
+                  "elType": "widget",
+                  "widgetType": "counter",
+                  "settings": {
+                    "starting_number": 0,
+                    "ending_number": 15,
+                    "suffix": "+",
+                    "title": "Années d'expertise",
+                    "number_color": "#C9A87C",
+                    "number_typography_typography": "custom",
+                    "number_typography_font_family": "Playfair Display",
+                    "number_typography_font_size": {"unit": "px", "size": 48},
+                    "title_color": "#3D3229",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Inter",
+                    "title_typography_font_size": {"unit": "px", "size": 14}
+                  }
+                },
+                {
+                  "id": "stat-2",
+                  "elType": "widget",
+                  "widgetType": "counter",
+                  "settings": {
+                    "starting_number": 0,
+                    "ending_number": 1200,
+                    "suffix": "+",
+                    "title": "Clientes satisfaites",
+                    "number_color": "#C9A87C",
+                    "number_typography_typography": "custom",
+                    "number_typography_font_family": "Playfair Display",
+                    "number_typography_font_size": {"unit": "px", "size": 48},
+                    "title_color": "#3D3229",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Inter",
+                    "title_typography_font_size": {"unit": "px", "size": 14}
+                  }
+                },
+                {
+                  "id": "stat-3",
+                  "elType": "widget",
+                  "widgetType": "counter",
+                  "settings": {
+                    "starting_number": 0,
+                    "ending_number": 4.9,
+                    "suffix": "/5",
+                    "title": "Note Google",
+                    "number_color": "#C9A87C",
+                    "number_typography_typography": "custom",
+                    "number_typography_font_family": "Playfair Display",
+                    "number_typography_font_size": {"unit": "px", "size": 48},
+                    "title_color": "#3D3229",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Inter",
+                    "title_typography_font_size": {"unit": "px", "size": 14}
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services-section",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F5F3EF",
+        "padding": {"unit": "px", "top": 100, "bottom": 100}
+      },
+      "elements": [
+        {
+          "id": "services-container",
+          "elType": "container",
+          "settings": {
+            "width": {"unit": "px", "size": 1200}
+          },
+          "elements": [
+            {
+              "id": "services-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Nos Soins Signature",
+                "header_size": "h2",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {"unit": "px", "size": 42},
+                "title_color": "#3D3229",
+                "_margin": {"unit": "px", "bottom": 60}
+              }
+            },
+            {
+              "id": "services-grid",
+              "elType": "container",
+              "settings": {
+                "container_type": "grid",
+                "grid_columns_grid": {"unit": "fr", "size": 1},
+                "grid_columns_grid_tablet": {"unit": "fr", "size": 2},
+                "grid_columns_grid_mobile": {"unit": "fr", "size": 1},
+                "grid_gap": {"unit": "px", "column": 30, "row": 30}
+              },
+              "elements": [
+                {
+                  "id": "service-1",
+                  "elType": "container",
+                  "settings": {
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {"unit": "px", "top": 16, "right": 16, "bottom": 16, "left": 16},
+                    "padding": {"unit": "px", "top": 40, "right": 30, "bottom": 40, "left": 30}
+                  },
+                  "elements": [
+                    {
+                      "id": "service-icon-1",
+                      "elType": "widget",
+                      "widgetType": "icon",
+                      "settings": {
+                        "selected_icon": {"value": "fas fa-spa", "library": "fa-solid"},
+                        "size": {"unit": "px", "size": 40},
+                        "primary_color": "#C9A87C",
+                        "_margin": {"unit": "px", "bottom": 20}
+                      }
+                    },
+                    {
+                      "id": "service-title-1",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "HydraFacial Deluxe",
+                        "header_size": "h3",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {"unit": "px", "size": 24},
+                        "title_color": "#3D3229",
+                        "_margin": {"unit": "px", "bottom": 12}
+                      }
+                    },
+                    {
+                      "id": "service-desc-1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "Nettoyage en profondeur, extraction des impuretés et hydratation intense pour un teint éclatant.",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit": "px", "size": 15},
+                        "text_color": "#6B5D4F",
+                        "_margin": {"unit": "px", "bottom": 20}
+                      }
+                    },
+                    {
+                      "id": "service-meta-1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<span style=\"color: #C9A87C; font-weight: 600;\">60 min</span> • <span style=\"color: #3D3229; font-weight: 700;\">85€</span>",
+                        "align": "left"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "service-2",
+                  "elType": "container",
+                  "settings": {
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {"unit": "px", "top": 16, "right": 16, "bottom": 16, "left": 16},
+                    "padding": {"unit": "px", "top": 40, "right": 30, "bottom": 40, "left": 30}
+                  },
+                  "elements": [
+                    {
+                      "id": "service-icon-2",
+                      "elType": "widget",
+                      "widgetType": "icon",
+                      "settings": {
+                        "selected_icon": {"value": "fas fa-sun", "library": "fa-solid"},
+                        "size": {"unit": "px", "size": 40},
+                        "primary_color": "#C9A87C",
+                        "_margin": {"unit": "px", "bottom": 20}
+                      }
+                    },
+                    {
+                      "id": "service-title-2",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Soin LED Thérapie",
+                        "header_size": "h3",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {"unit": "px", "size": 24},
+                        "title_color": "#3D3229",
+                        "_margin": {"unit": "px", "bottom": 12}
+                      }
+                    },
+                    {
+                      "id": "service-desc-2",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "Lumière LED régénérante pour stimuler le collagène et réduire les signes de l'âge.",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit": "px", "size": 15},
+                        "text_color": "#6B5D4F",
+                        "_margin": {"unit": "px", "bottom": 20}
+                      }
+                    },
+                    {
+                      "id": "service-meta-2",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<span style=\"color: #C9A87C; font-weight: 600;\">45 min</span> • <span style=\"color: #3D3229; font-weight: 700;\">65€</span>",
+                        "align": "left"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "service-3",
+                  "elType": "container",
+                  "settings": {
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {"unit": "px", "top": 16, "right": 16, "bottom": 16, "left": 16},
+                    "padding": {"unit": "px", "top": 40, "right": 30, "bottom": 40, "left": 30}
+                  },
+                  "elements": [
+                    {
+                      "id": "service-icon-3",
+                      "elType": "widget",
+                      "widgetType": "icon",
+                      "settings": {
+                        "selected_icon": {"value": "fas fa-leaf", "library": "fa-solid"},
+                        "size": {"unit": "px", "size": 40},
+                        "primary_color": "#C9A87C",
+                        "_margin": {"unit": "px", "bottom": 20}
+                      }
+                    },
+                    {
+                      "id": "service-title-3",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Peeling Douceur",
+                        "header_size": "h3",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {"unit": "px", "size": 24},
+                        "title_color": "#3D3229",
+                        "_margin": {"unit": "px", "bottom": 12}
+                      }
+                    },
+                    {
+                      "id": "service-desc-3",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "Exfoliation chimique douce pour un renouvellement cellulaire et une peau uniforme.",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit": "px", "size": 15},
+                        "text_color": "#6B5D4F",
+                        "_margin": {"unit": "px", "bottom": 20}
+                      }
+                    },
+                    {
+                      "id": "service-meta-3",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<span style=\"color: #C9A87C; font-weight: 600;\">30 min</span> • <span style=\"color: #3D3229; font-weight: 700;\">55€</span>",
+                        "align": "left"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "service-4",
+                  "elType": "container",
+                  "settings": {
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {"unit": "px", "top": 16, "right": 16, "bottom": 16, "left": 16},
+                    "padding": {"unit": "px", "top": 40, "right": 30, "bottom": 40, "left": 30}
+                  },
+                  "elements": [
+                    {
+                      "id": "service-icon-4",
+                      "elType": "widget",
+                      "widgetType": "icon",
+                      "settings": {
+                        "selected_icon": {"value": "fas fa-hands", "library": "fa-solid"},
+                        "size": {"unit": "px", "size": 40},
+                        "primary_color": "#C9A87C",
+                        "_margin": {"unit": "px", "bottom": 20}
+                      }
+                    },
+                    {
+                      "id": "service-title-4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Modelage Détente",
+                        "header_size": "h3",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {"unit": "px", "size": 24},
+                        "title_color": "#3D3229",
+                        "_margin": {"unit": "px", "bottom": 12}
+                      }
+                    },
+                    {
+                      "id": "service-desc-4",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "Massage relaxant du corps complet pour une relaxation profonde et un lâcher-prise total.",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit": "px", "size": 15},
+                        "text_color": "#6B5D4F",
+                        "_margin": {"unit": "px", "bottom": 20}
+                      }
+                    },
+                    {
+                      "id": "service-meta-4",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<span style=\"color: #C9A87C; font-weight: 600;\">90 min</span> • <span style=\"color: #3D3229; font-weight: 700;\">120€</span>",
+                        "align": "left"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cta-section",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#3D3229",
+        "padding": {"unit": "px", "top": 100, "bottom": 100}
+      },
+      "elements": [
+        {
+          "id": "cta-container",
+          "elType": "container",
+          "settings": {
+            "width": {"unit": "px", "size": 800},
+            "text_align": "center"
+          },
+          "elements": [
+            {
+              "id": "cta-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Prête à offrir le meilleur à votre peau ?",
+                "header_size": "h2",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {"unit": "px", "size": 42},
+                "title_color": "#FFFFFF",
+                "_margin": {"unit": "px", "bottom": 20}
+              }
+            },
+            {
+              "id": "cta-text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "Réservez votre premier soin en ligne et bénéficiez d'un diagnostic personnalisé offert.",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {"unit": "px", "size": 18},
+                "text_color": "rgba(255,255,255,0.8)",
+                "_margin": {"unit": "px", "bottom": 40}
+              }
+            },
+            {
+              "id": "cta-button",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Prendre rendez-vous",
+                "align": "center",
+                "size": "lg",
+                "background_color": "#C9A87C",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {"unit": "px", "top": 50, "right": 50, "bottom": 50, "left": 50},
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_weight": "600",
+                "hover_background_color": "#B8996D"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "background_background": "classic",
+    "background_color": "#FDFBF7"
+  }
+}
