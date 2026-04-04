@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide Elementor - Landing Page Spa</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container { max-width: 1400px; margin: 0 auto; }
+        h1 { text-align: center; color: #2C2C2C; margin-bottom: 30px; }
+        
+        /* Section principale */
+        .main-section {
+            background: #F5F1ED;
+            border-radius: 10px;
+            padding: 20px;
+            border: 3px solid #D4C4B5;
+            margin-bottom: 20px;
+        }
+        .section-header {
+            color: #8B7355;
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+        
+        /* Layout 2 colonnes */
+        .row { display: flex; gap: 20px; }
+        .col { flex: 1; }
+        
+        /* Colonne */
+        .column-box {
+            border: 2px solid #C4A574;
+            border-radius: 5px;
+            padding: 15px;
+            min-height: 600px;
+        }
+        .col-title {
+            text-align: center;
+            color: #C4A574;
+            font-weight: bold;
+            margin-bottom: 20px;
+            padding: 5px;
+            background: rgba(196, 165, 116, 0.1);
+            border-radius: 5px;
+        }
+        
+        /* Widgets */
+        .widget {
+            margin-bottom: 15px;
+            padding: 15px;
+            border-radius: 8px;
+            position: relative;
+        }
+        .widget-label {
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            background: #fff;
+            padding: 2px 8px;
+            font-size: 11px;
+            font-weight: bold;
+            color: #666;
+            border-radius: 3px;
+        }
+        
+        /* Badge */
+        .widget-badge {
+            background: #E8DFD5;
+            color: #8B7355;
+            border-radius: 20px;
+            display: inline-block;
+            padding: 10px 20px;
+        }
+        .widget-badge .widget-label { background: #E8DFD5; }
+        
+        /* Heading */
+        .widget-heading {
+            background: #fff;
+            border: 2px solid #2C2C2C;
+        }
+        .widget-heading h2 {
+            font-family: Georgia, 'Playfair Display', serif;
+            font-size: 28px;
+            color: #2C2C2C;
+            margin: 5px 0;
+        }
+        .widget-heading .specs {
+            color: #666;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+        
+        /* Text Editor */
+        .widget-text {
+            background: #f8f9fa;
+            border: 1px solid #ddd;
+        }
+        .widget-text p {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        /* Buttons */
+        .button-row { display: flex; gap: 15px; }
+        .widget-button {
+            flex: 1;
+            text-align: center;
+            padding: 15px;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        .btn-primary {
+            background: #C4A574;
+            color: white;
+            border: 2px solid #C4A574;
+        }
+        .btn-outline {
+            background: transparent;
+            color: #C4A574;
+            border: 2px solid #C4A574;
+        }
+        
+        /* Rating */
+        .widget-rating {
+            background: #FFF3BF;
+            border: 1px solid #FFD700;
+        }
+        .stars { color: #FFD700; font-size: 20px; margin-bottom: 5px; }
+        .rating-text { color: #666; font-size: 14px; }
+        .satisfaction { color: #999; font-size: 13px; margin-top: 5px; }
+        
+        /* Container droit */
+        .widget-container {
+            background: #F0E6DC;
+            border-radius: 20px;
+            padding: 30px;
+            min-height: 450px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+        }
+        .widget-container .widget-label {
+            background: #F0E6DC;
+            color: #8B7355;
+        }
+        
+        /* Image */
+        .widget-image {
+            width: 150px;
+            height: 150px;
+            background: white;
+            border: 2px solid #C4A574;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 40px 0;
+            font-size: 60px;
+        }
+        .image-label {
+            position: absolute;
+            top: 200px;
+            background: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            color: #666;
+        }
+        
+        /* Card */
+        .widget-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            width: 90%;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            margin-top: auto;
+        }
+        .card-title { font-weight: 600; color: #2C2C2C; font-size: 14px; }
+        .card-subtitle { color: #999; font-size: 12px; margin-top: 4px; }
+        
+        /* Palette */
+        .palette { margin-top: 30px; }
+        .palette h3 { margin-bottom: 15px; color: #2C2C2C; }
+        .colors { display: flex; flex-wrap: wrap; gap: 15px; }
+        .color-box {
+            text-align: center;
+        }
+        .color-swatch {
+            width: 80px;
+            height: 50px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            margin-bottom: 5px;
+        }
+        .color-code { font-size: 12px; color: #666; font-family: monospace; }
+        .color-name { font-size: 11px; color: #999; }
+        
+        /* CSS Code Section */
+        .css-section {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            overflow-x: auto;
+        }
+        .css-section h3 { color: #66d9ef; margin-bottom: 15px; }
+        pre { font-family: 'Monaco', 'Consolas', monospace; font-size: 13px; line-height: 1.5; }
+        .comment { color: #75715e; }
+        .selector { color: #a6e22e; }
+        .property { color: #66d9ef; }
+        .value { color: #e6db74; }
+        
+        /* Specs table */
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 12px;
+        }
+        .specs-table td {
+            padding: 5px 10px;
+            border-bottom: 1px solid #eee;
+        }
+        .specs-table td:first-child {
+            color: #666;
+            width: 40%;
+        }
+        .specs-table td:last-child {
+            color: #2C2C2C;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛠️ Guide Complet Elementor - Landing Page Spa</h1>
+        
+        <!-- Section principale -->
+        <div class="main-section">
+            <div class="section-header">
+                SECTION | Structure: 2 colonnes | Min Height: 600px | Gap: 60px | Background: #F5F1ED
+            </div>
+            
+            <div class="row">
+                <!-- Colonne Gauche -->
+                <div class="col">
+                    <div class="column-box">
+                        <div class="col-title">COLONNE GAUCHE (50%)</div>
+                        
+                        <!-- Badge -->
+                        <div class="widget widget-badge">
+                            <span class="widget-label">HTML Widget</span>
+                            <strong>🕐 Réservez en ligne 24h/24</strong>
+                            <table class="specs-table">
+                                <tr><td>Background</td><td>#E8DFD5</td></tr>
+                                <tr><td>Text Color</td><td>#8B7355</td></tr>
+                                <tr><td>Border Radius</td><td>20px (pill)</td></tr>
+                                <tr><td>Padding</td><td>8px 16px</td></tr>
+                                <tr><td>Font Size</td><td>13px</td></tr>
+                            </table>
+                        </div>
+                        
+                        <!-- Heading -->
+                        <div class="widget widget-heading">
+                            <span class="widget-label">HEADING Widget (H1)</span>
+                            <h2>Révélez votre éclat naturel</h2>
+                            <div class="specs">
+                                <table class="specs-table">
+                                    <tr><td>Font Family</td><td>Playfair Display / Georgia</td></tr>
+                                    <tr><td>Font Size</td><td>52px (Desktop) / 36px (Mobile)</td></tr>
+                                    <tr><td>Font Weight</td><td>700 (Bold)</td></tr>
+                                    <tr><td>Color</td><td>#2C2C2C</td></tr>
+                                    <tr><td>Line Height</td><td>1.2</td></tr>
+                                    <tr><td>Margin Bottom</td><td>24px</td></tr>
+                                </table>
+                            </div>
+                        </div>
+                        
+                        <!-- Text Editor -->
+                        <div class="widget widget-text">
+                            <span class="widget-label">TEXT EDITOR Widget</span>
+                            <p>Soins visage haute technologie et modelage relaxant dans un cocon de sérénité au cœur de Lyon.</p>
+                            <table class="specs-table">
+                                <tr><td>Font Family</td><td>Open Sans / Roboto</td></tr>
+                                <tr><td>Font Size</td><td>16px</td></tr>
+                                <tr><td>Color</td><td>#666666</td></tr>
+                                <tr><td>Line Height</td><td>1.6</td></tr>
+                            </table>
+                        </div>
+                        
+                        <!-- Buttons -->
+                        <div class="widget">
+                            <span class="widget-label">BUTTONS (2 widgets dans Inner Section)</span>
+                            <div class="button-row">
+                                <div class="widget-button btn-primary">
+                                    <strong>BUTTON 1 - Solid</strong><br>
+                                    <small>"Réserver un soin"</small><br>
+                                    <small style="opacity:0.8">bg: #C4A574 | radius: 25px</small>
+                                </div>
+                                <div class="widget-button btn-outline">
+                                    <strong>BUTTON 2 - Outline</strong><br>
+                                    <small>"Découvrir nos soins"</small><br>
+                                    <small>border: 2px #C4A574 | radius: 25px</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Rating -->
+                        <div class="widget widget-rating">
+                            <span class="widget-label">HTML Widget (Custom)</span>
+                            <div class="stars">★★★★★</div>
+                            <div class="rating-text">4.9/5 (127 avis)</div>
+                            <div class="satisfaction">+500 clientes satisfaites</div>
+                            <table class="specs-table" style="margin-top:10px">
+                                <tr><td>Stars Color</td><td>#FFD700</td></tr>
+                                <tr><td>Rating Text</td><td>#666666, 14px</td></tr>
+                                <tr><td>Satisfaction</td><td>#999999, 13px</td></tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Colonne Droite -->
+                <div class="col">
+                    <div class="column-box">
+                        <div class="col-title">COLONNE DROITE (50%)</div>
+                        
+                        <div class="widget-container">
+                            <span class="widget-label">CONTAINER Widget</span>
+                            <table class="specs-table" style="position:absolute;top:40px;right:20px;width:200px;background:rgba(255,255,255,0.8);padding:10px;border-radius:5px">
+                                <tr><td>Background</td><td>#F0E6DC</td></tr>
+                                <tr><td>Border Radius</td><td>20px</td></tr>
+                                <tr><td>Width</td><td>420px (fixed)</td></tr>
+                                <tr><td>Min Height</td><td>380px</td></tr>
+                            </table>
+                            
+                            <div class="widget-image">
+                                🧖‍♀️
+                            </div>
+                            <div class="image-label">IMAGE / HTML Widget<br>120x120px | Center</div>
+                            
+                            <div class="widget-card">
+                                <span class="widget-label" style="background:#fff;left:5px">HTML Widget</span>
+                                <div class="card-title">🧴 Prochain RDV</div>
+                                <div class="card-subtitle">HydraFacial - 14h30</div>
+                                <table class="specs-table" style="margin-top:10px;font-size:11px">
+                                    <tr><td>Background</td><td>#FFFFFF</td></tr>
+                                    <tr><td>Box Shadow</td><td>0 4px 12px rgba(0,0,0,0.08)</td></tr>
+                                    <tr><td>Border Radius</td><td>12px</td></tr>
+                                    <tr><td>Position</td><td>Bottom center</td></tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Palette de couleurs -->
+        <div class="palette">
+            <h3>🎨 Palette de Couleurs</h3>
+            <div class="colors">
+                <div class="color-box">
+                    <div class="color-swatch" style="background:#F5F1ED"></div>
+                    <div class="color-code">#F5F1ED</div>
+                    <div class="color-name">Section bg</div>
+                </div>
+                <div class="color-box">
+                    <div class="color-swatch" style="background:#E8DFD5"></div>
+                    <div class="color-code">#E8DFD5</div>
+                    <div class="color-name">Badge bg</div>
+                </div>
+                <div class="color-box">
+                    <div class="color-swatch" style="background:#C4A574"></div>
+                    <div class="color-code">#C4A574</div>
+                    <div class="color-name">Bouton / Accent</div>
+                </div>
+                <div class="color-box">
+                    <div class="color-swatch" style="background:#F0E6DC"></div>
+                    <div class="color-code">#F0E6DC</div>
+                    <div class="color-name">Container droit</div>
+                </div>
+                <div class="color-box">
+                    <div class="color-swatch" style="background:#2C2C2C"></div>
+                    <div class="color-code">#2C2C2C</div>
+                    <div class="color-name">Titre principal</div>
+                </div>
+                <div class="color-box">
+                    <div class="color-swatch" style="background:#666666"></div>
+                    <div class="color-code">#666666</div>
+                    <div class="color-name">Texte description</div>
+                </div>
+                <div class="color-box">
+                    <div class="color-swatch" style="background:#FFD700"></div>
+                    <div class="color-code">#FFD700</div>
+                    <div class="color-name">Étoiles</div>
+                </div>
+                <div class="color-box">
+                    <div class="color-swatch" style="background:#FFFFFF;border:1px solid #ddd"></div>
+                    <div class="color-code">#FFFFFF</div>
+                    <div class="color-name">Carte / Clean</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Code CSS -->
+        <div class="css-section">
+            <h3>📝 Code CSS Custom (Elementor > Site Settings > Custom CSS)</h3>
+            <pre>
+<span class="comment">/* Badge pill */</span>
+<span class="selector">.spa-badge</span> {
+    <span class="property">display</span>: <span class="value">inline-block</span>;
+    <span class="property">background-color</span>: <span class="value">#E8DFD5</span>;
+    <span class="property">color</span>: <span class="value">#8B7355</span>;
+    <span class="property">font-size</span>: <span class="value">13px</span>;
+    <span class="property">padding</span>: <span class="value">8px 16px</span>;
+    <span class="property">border-radius</span>: <span class="value">20px</span>;
+}
+
+<span class="comment">/* Étoiles avis */</span>
+<span class="selector">.spa-rating .stars</span> {
+    <span class="property">color</span>: <span class="value">#FFD700</span>;
+    <span class="property">font-size</span>: <span class="value">18px</span>;
+    <span class="property">letter-spacing</span>: <span class="value">2px</span>;
+}
+
+<span class="comment">/* Carte RDV */</span>
+<span class="selector">.appointment-card</span> {
+    <span class="property">background</span>: <span class="value">#FFFFFF</span>;
+    <span class="property">border-radius</span>: <span class="value">12px</span>;
+    <span class="property">padding</span>: <span class="value">16px 20px</span>;
+    <span class="property">box-shadow</span>: <span class="value">0 4px 12px rgba(0,0,0,0.08)</span>;
+}
+
+<span class="comment">/* Conteneur boutons */</span>
+<span class="selector">.spa-buttons-wrapper</span> {
+    <span class="property">display</span>: <span class="value">flex</span>;
+    <span class="property">gap</span>: <span class="value">16px</span>;
+    <span class="property">flex-wrap</span>: <span class="value">wrap</span>;
+}</pre>
+        </div>
+        
+        <!-- Responsive -->
+        <div style="background:#fff;padding:20px;border-radius:8px;margin-top:20px">
+            <h3 style="color:#2C2C2C;margin-bottom:15px">📱 Responsive Settings</h3>
+            <table class="specs-table" style="font-size:14px">
+                <tr>
+                    <td><strong>Desktop (>1024px)</strong></td>
+                    <td>2 colonnes côte à côte | Tailles pleines</td>
+                </tr>
+                <tr>
+                    <td><strong>Tablette (768-1024px)</strong></td>
+                    <td>1 colonne (stack vertical) | Réduire espacements</td>
+                </tr>
+                <tr>
+                    <td><strong>Mobile (<768px)</strong></td>
+                    <td>1 colonne | Heading: 36px | Boutons: full width</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,587 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "hermes-agent",
+  "elements": [
+    {
+      "type": "text",
+      "id": "title_main",
+      "x": 400,
+      "y": 20,
+      "width": 400,
+      "height": 40,
+      "text": "🛠️ STRUCTURE WIDGETS ELEMENTOR",
+      "fontSize": 28,
+      "fontFamily": 1,
+      "strokeColor": "#2C2C2C",
+      "textAlign": "center",
+      "originalText": "🛠️ STRUCTURE WIDGETS ELEMENTOR",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "section_main",
+      "x": 50,
+      "y": 80,
+      "width": 1100,
+      "height": 650,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#F5F1ED",
+      "fillStyle": "solid",
+      "strokeColor": "#8B7355",
+      "strokeWidth": 3,
+      "boundElements": [
+        {
+          "id": "text_section",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "text_section",
+      "x": 60,
+      "y": 90,
+      "width": 200,
+      "height": 25,
+      "text": "SECTION - bg: #F5F1ED",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#8B7355",
+      "containerId": "section_main",
+      "originalText": "SECTION - bg: #F5F1ED",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "col_left",
+      "x": 80,
+      "y": 130,
+      "width": 480,
+      "height": 560,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "transparent",
+      "strokeColor": "#C4A574",
+      "strokeWidth": 2,
+      "boundElements": [
+        {
+          "id": "text_col_left",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "text_col_left",
+      "x": 220,
+      "y": 140,
+      "width": 200,
+      "height": 20,
+      "text": "COLONNE GAUCHE (50%)",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#C4A574",
+      "containerId": "col_left",
+      "originalText": "COLONNE GAUCHE (50%)",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "widget_badge",
+      "x": 100,
+      "y": 180,
+      "width": 200,
+      "height": 40,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#E8DFD5",
+      "fillStyle": "solid",
+      "strokeColor": "#8B7355",
+      "boundElements": [
+        {
+          "id": "text_badge",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "text_badge",
+      "x": 110,
+      "y": 190,
+      "width": 180,
+      "height": 20,
+      "text": "HTML Widget - Badge",
+      "fontSize": 12,
+      "fontFamily": 1,
+      "strokeColor": "#8B7355",
+      "containerId": "widget_badge",
+      "originalText": "HTML Widget - Badge",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "widget_heading",
+      "x": 100,
+      "y": 240,
+      "width": 400,
+      "height": 80,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeColor": "#2C2C2C",
+      "boundElements": [
+        {
+          "id": "text_heading",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "text_heading",
+      "x": 120,
+      "y": 250,
+      "width": 360,
+      "height": 60,
+      "text": "HEADING Widget\\nTitle: Révélez votre éclat naturel\\nFont: Playfair Display, 52px",
+      "fontSize": 12,
+      "fontFamily": 1,
+      "strokeColor": "#2C2C2C",
+      "containerId": "widget_heading",
+      "originalText": "HEADING Widget\\nTitle: Révélez votre éclat naturel\\nFont: Playfair Display, 52px",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "widget_text",
+      "x": 100,
+      "y": 340,
+      "width": 380,
+      "height": 60,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeColor": "#666666",
+      "boundElements": [
+        {
+          "id": "text_text",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "text_text",
+      "x": 110,
+      "y": 350,
+      "width": 360,
+      "height": 40,
+      "text": "TEXT EDITOR - Description\\nSize: 16px | Color: #666666",
+      "fontSize": 12,
+      "fontFamily": 1,
+      "strokeColor": "#666666",
+      "containerId": "widget_text",
+      "originalText": "TEXT EDITOR - Description\\nSize: 16px | Color: #666666",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "widget_btn1",
+      "x": 100,
+      "y": 420,
+      "width": 160,
+      "height": 50,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#C4A574",
+      "fillStyle": "solid",
+      "strokeColor": "#C4A574",
+      "boundElements": [
+        {
+          "id": "text_btn1",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "text_btn1",
+      "x": 110,
+      "y": 430,
+      "width": 140,
+      "height": 30,
+      "text": "BUTTON - Solid\\nbg: #C4A574\\nRadius: 25px",
+      "fontSize": 11,
+      "fontFamily": 1,
+      "strokeColor": "#ffffff",
+      "containerId": "widget_btn1",
+      "originalText": "BUTTON - Solid\\nbg: #C4A574\\nRadius: 25px",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "widget_btn2",
+      "x": 280,
+      "y": 420,
+      "width": 160,
+      "height": 50,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeColor": "#C4A574",
+      "strokeWidth": 3,
+      "boundElements": [
+        {
+          "id": "text_btn2",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "text_btn2",
+      "x": 290,
+      "y": 430,
+      "width": 140,
+      "height": 30,
+      "text": "BUTTON - Outline\\nBorder: 2px #C4A574\\nRadius: 25px",
+      "fontSize": 11,
+      "fontFamily": 1,
+      "strokeColor": "#C4A574",
+      "containerId": "widget_btn2",
+      "originalText": "BUTTON - Outline\\nBorder: 2px #C4A574\\nRadius: 25px",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "widget_rating",
+      "x": 100,
+      "y": 490,
+      "width": 340,
+      "height": 60,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#fff3bf",
+      "fillStyle": "solid",
+      "strokeColor": "#FFD700",
+      "boundElements": [
+        {
+          "id": "text_rating",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "text_rating",
+      "x": 110,
+      "y": 500,
+      "width": 320,
+      "height": 40,
+      "text": "HTML Widget - Avis\\n★★★★★ 4.9/5 (127 avis) | +500 clientes",
+      "fontSize": 12,
+      "fontFamily": 1,
+      "strokeColor": "#666666",
+      "containerId": "widget_rating",
+      "originalText": "HTML Widget - Avis\\n★★★★★ 4.9/5 (127 avis) | +500 clientes",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "col_right",
+      "x": 600,
+      "y": 130,
+      "width": 520,
+      "height": 560,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "transparent",
+      "strokeColor": "#C4A574",
+      "strokeWidth": 2,
+      "boundElements": [
+        {
+          "id": "text_col_right",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "text_col_right",
+      "x": 760,
+      "y": 140,
+      "width": 200,
+      "height": 20,
+      "text": "COLONNE DROITE (50%)",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#C4A574",
+      "containerId": "col_right",
+      "originalText": "COLONNE DROITE (50%)",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "widget_container",
+      "x": 650,
+      "y": 180,
+      "width": 420,
+      "height": 480,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#F0E6DC",
+      "fillStyle": "solid",
+      "strokeColor": "#E8DFD5",
+      "boundElements": [
+        {
+          "id": "text_container",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "text_container",
+      "x": 700,
+      "y": 200,
+      "width": 320,
+      "height": 40,
+      "text": "CONTAINER Widget\\nbg: #F0E6DC | Radius: 20px | 420x480px",
+      "fontSize": 12,
+      "fontFamily": 1,
+      "strokeColor": "#8B7355",
+      "containerId": "widget_container",
+      "originalText": "CONTAINER Widget\\nbg: #F0E6DC | Radius: 20px | 420x480px",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "widget_image",
+      "x": 780,
+      "y": 280,
+      "width": 160,
+      "height": 100,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeColor": "#C4A574",
+      "boundElements": [
+        {
+          "id": "text_image",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "text_image",
+      "x": 790,
+      "y": 310,
+      "width": 140,
+      "height": 40,
+      "text": "IMAGE / HTML\\nEmoji spa\\n120x120px",
+      "fontSize": 11,
+      "fontFamily": 1,
+      "strokeColor": "#666666",
+      "containerId": "widget_image",
+      "originalText": "IMAGE / HTML\\nEmoji spa\\n120x120px",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "widget_card",
+      "x": 710,
+      "y": 480,
+      "width": 300,
+      "height": 100,
+      "roundness": {
+        "type": 3
+      },
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeColor": "#e0e0e0",
+      "boundElements": [
+        {
+          "id": "text_card",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "text_card",
+      "x": 720,
+      "y": 500,
+      "width": 280,
+      "height": 60,
+      "text": "HTML Widget - Carte RDV\\nBox-shadow: 0 4px 12px rgba(0,0,0,0.08)\\nProchain RDV | HydraFacial - 14h30",
+      "fontSize": 11,
+      "fontFamily": 1,
+      "strokeColor": "#666666",
+      "containerId": "widget_card",
+      "originalText": "HTML Widget - Carte RDV\\nBox-shadow: 0 4px 12px rgba(0,0,0,0.08)\\nProchain RDV | HydraFacial - 14h30",
+      "autoResize": true
+    },
+    {
+      "type": "text",
+      "id": "legend_title",
+      "x": 50,
+      "y": 760,
+      "width": 200,
+      "height": 25,
+      "text": "PALETTE COULEURS:",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#2C2C2C",
+      "originalText": "PALETTE COULEURS:",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "color1",
+      "x": 50,
+      "y": 800,
+      "width": 80,
+      "height": 40,
+      "backgroundColor": "#F5F1ED",
+      "fillStyle": "solid",
+      "strokeColor": "#333"
+    },
+    {
+      "type": "text",
+      "id": "text_color1",
+      "x": 50,
+      "y": 850,
+      "width": 80,
+      "height": 15,
+      "text": "#F5F1ED",
+      "fontSize": 10,
+      "fontFamily": 1,
+      "strokeColor": "#666",
+      "originalText": "#F5F1ED",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "color2",
+      "x": 150,
+      "y": 800,
+      "width": 80,
+      "height": 40,
+      "backgroundColor": "#C4A574",
+      "fillStyle": "solid",
+      "strokeColor": "#333"
+    },
+    {
+      "type": "text",
+      "id": "text_color2",
+      "x": 150,
+      "y": 850,
+      "width": 80,
+      "height": 15,
+      "text": "#C4A574",
+      "fontSize": 10,
+      "fontFamily": 1,
+      "strokeColor": "#666",
+      "originalText": "#C4A574",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "color3",
+      "x": 250,
+      "y": 800,
+      "width": 80,
+      "height": 40,
+      "backgroundColor": "#F0E6DC",
+      "fillStyle": "solid",
+      "strokeColor": "#333"
+    },
+    {
+      "type": "text",
+      "id": "text_color3",
+      "x": 250,
+      "y": 850,
+      "width": 80,
+      "height": 15,
+      "text": "#F0E6DC",
+      "fontSize": 10,
+      "fontFamily": 1,
+      "strokeColor": "#666",
+      "originalText": "#F0E6DC",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "color4",
+      "x": 350,
+      "y": 800,
+      "width": 80,
+      "height": 40,
+      "backgroundColor": "#2C2C2C",
+      "fillStyle": "solid",
+      "strokeColor": "#333"
+    },
+    {
+      "type": "text",
+      "id": "text_color4",
+      "x": 350,
+      "y": 850,
+      "width": 80,
+      "height": 15,
+      "text": "#2C2C2C",
+      "fontSize": 10,
+      "fontFamily": 1,
+      "strokeColor": "#666",
+      "originalText": "#2C2C2C",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "color5",
+      "x": 450,
+      "y": 800,
+      "width": 80,
+      "height": 40,
+      "backgroundColor": "#FFD700",
+      "fillStyle": "solid",
+      "strokeColor": "#333"
+    },
+    {
+      "type": "text",
+      "id": "text_color5",
+      "x": 450,
+      "y": 850,
+      "width": 80,
+      "height": 15,
+      "text": "#FFD700",
+      "fontSize": 10,
+      "fontFamily": 1,
+      "strokeColor": "#666",
+      "originalText": "#FFD700",
+      "autoResize": true
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff",
+    "zoom": 0.8
+  }
+}
